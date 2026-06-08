@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "href": "/",             "label": "الرئيسية", "icon": "Home" },
+    { "href": "/hsk-levels",   "label": "المستويات", "icon": "Layers" },
+    { "href": "/practice",     "label": "التمارين",  "icon": "Sparkles" },
+    { "href": "/progress",     "label": "تقدمي",     "icon": "TrendingUp" }
+  ]
+}
